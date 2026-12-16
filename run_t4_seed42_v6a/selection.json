@@ -1,0 +1,44 @@
+{
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/checkpoints/step0050": {
+    "all": 0.98,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.94,
+    "invalid": 0.0
+  },
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/checkpoints/step0100": {
+    "all": 0.98,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.94,
+    "invalid": 0.0
+  },
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/checkpoints/step0150": {
+    "all": 0.99,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.97,
+    "invalid": 0.0
+  },
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/checkpoints/step0200": {
+    "all": 0.99,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.97,
+    "invalid": 0.0
+  },
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/checkpoints/step0250": {
+    "all": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.98,
+    "invalid": 0.0
+  },
+  "/kaggle/working/dl_project2_runs/run_t4_seed42_v6a/adapter": {
+    "all": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.98,
+    "invalid": 0.0
+  }
+}
